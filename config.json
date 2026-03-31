@@ -1,0 +1,68 @@
+{
+  "discord_webhook_url": "",
+  "promo_keywords": ["special", "offer", "save", "discount", "limited time", "flash", "deal", "concession", "free", "waived", "sign", "now leasing"],
+  "navigation_timeout_ms": 30000,
+  "max_retries_per_site": 2,
+  "properties": [
+    {
+      "name": "Park Place Tempe",
+      "url": "https://www.parkplacetempe.com/",
+      "strategy": "park_place_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": {
+        "price": [],
+        "promo": []
+      }
+    },
+    {
+      "name": "UH Tempe",
+      "url": "https://www.uh-tempe.com/",
+      "strategy": "uh_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "Canvas Tempe",
+      "url": "https://www.canvastempe.com/",
+      "strategy": "canvas_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "Apollo Tempe",
+      "url": "https://www.apollotempe.com/",
+      "strategy": "apollo_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "Vertex Tempe",
+      "url": "https://www.vertextempe.com/",
+      "strategy": "vertex_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "Nine20 Tempe",
+      "url": "https://www.nine20tempe.com/",
+      "strategy": "nine20_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "Union Tempe",
+      "url": "https://www.uniontempe.com/",
+      "strategy": "union_tempe",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    },
+    {
+      "name": "The Carmin",
+      "url": "https://www.thecarmin.com/",
+      "strategy": "the_carmin",
+      "unit_keywords": ["4x4", "4 bed", "4-bedroom", "4 bedroom", "4 bath", "4-bath", "4 bathroom"],
+      "selectors": { "price": [], "promo": [] }
+    }
+  ]
+}
+
